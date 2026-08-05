@@ -4,7 +4,7 @@ import time
 
 # ṭwilio credentials
 
-account_sid="-----CREDENTIAL----"
+account_sid="-----CREDENTIAL ----"
 auth_token="------CREDENTIAL-------"
 
 client=Client(account_sid,auth_token)
